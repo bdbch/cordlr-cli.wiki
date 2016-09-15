@@ -1,1 +1,10 @@
-TBD
+* [Setup](setup)
+  * [Package Installation](package-installation)
+  * [Configuration](configuration)
+  * [Run the Bot](run-the-bot)
+* [Commands](commands)
+  * [Base](commands-base)
+  * [Moderation](commands-moderation)
+  * [Role](commands-role)
+  * [Github](commands-github)
+  * [Trello](commands-trello)
