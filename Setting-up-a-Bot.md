@@ -1,5 +1,8 @@
 This guide will teach you how to setup a new Bot for your Discord server.
 
+**Important Note**<br>
+You can also use the Yeoman generators for [plugins](https://github.com/Devcord/generator-cordlr-plugin) or [servers](https://github.com/Devcord/generator-cordlr-server) to save time and energy.
+
 ## Register the Bot on Discord
 
 You can register your bot at https://discordapp.com/developers/applications/me. On this page, click on **New App**. Add a name for your bot and fill out the other fields. Click on "Create App" to finish of the bot creation.
