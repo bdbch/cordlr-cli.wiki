@@ -2,8 +2,6 @@
 * [Setup](setup)
   * [Setting up a Bot](setting-up-a-bot)
   * [Installing Plugins](installing-plugins)
-  * [Run the Bot](run-the-bot)
-  * [Using the Yeoman Generators](yeoman-generators)
 
 ## For Developers
 
@@ -24,4 +22,6 @@
 
 ## Resources
 
+* [Yeoman Generator for Bots](https://github.com/Devcord/generator-cordlr-server)
+* [Yeoman Generator for Plugins](https://github.com/Devcord/generator-cordlr-plugin)
 * [Cordlr Plugin](https://github.com/Devcord/cordlr-plugin)
