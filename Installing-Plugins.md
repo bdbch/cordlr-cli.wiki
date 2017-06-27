@@ -1,0 +1,17 @@
+Installing plugins in Cordlr works via NPM or Yarn and can be done really quick.
+
+## Searching for Cordlr Plugins
+
+You can use [this link](https://www.npmjs.com/search?q=cordlr-) to search for Plugins while we setup our own plugin repository.
+
+## Installing a plugin
+
+If you found a plugin you want to install you can use the following methods:
+
+###### Installing via NPM
+
+`npm install cordlr-[plugin-name] --save`
+
+###### Installing via Yarn
+
+`yarn add cordlr-[plugin-name]`
