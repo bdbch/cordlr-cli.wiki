@@ -15,3 +15,7 @@ If you found a plugin you want to install you can use the following methods:
 ###### Installing via Yarn
 
 `yarn add cordlr-[plugin-name]`
+
+## Adding a plugin to your configuration
+
+Inside your bots **cordlr.json** add the plugin name to the array of **plugins**.
