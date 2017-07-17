@@ -1,4 +1,4 @@
-This tutorial page will give you more informations on how to install Cordlr onto your System.
+This tutorial page will give you more information on how to install Cordlr on your System.
 
 ## Dependencies & Required Software
 
@@ -10,45 +10,45 @@ Make sure you have the following dependencies installed on your system.
 
 ## Installation
 
-The installation of Cordlr is straight forward and works exactly like any other global Node.js dependency. You can use **NPM** or **Yarn** to install Cordlr.
+The Installation of Cordlr is straight forward and works exactly like any other global Node.js dependency. You can use **NPM** or **Yarn** to install Cordlr.
 
-### Installati latest versions from npmjs.com
+### Install latest versions from npmjs.com
 
-###### Installation via NPM
+###### Install via NPM
 
 ```
 npm i -g cordlr-cli
 ```
 
-###### Installation via Yarn
+###### Install via Yarn
 
 ```
 yarn global add cordlr-cli
 ```
 
-### Installating latest versions from Github
+### Install latest versions from Github
 
-###### Installation via NPM
+###### Install via NPM
 
 ```
 npm i -g Devcord/cordlr-cli
 ```
 
-###### Installation via Yarn
+###### Install via Yarn
 
 ```
 yarn global add Devcord/cordlr-cli
 ```
 
-### Installating unstable versions from Github
+### Install unstable versions from Github
 
-###### Installation via NPM
+###### Install via NPM
 
 ```
 npm i -g Devcord/cordlr-cli#unstable
 ```
 
-###### Installation via Yarn
+###### Install via Yarn
 
 ```
 yarn global add Devcord/cordlr-cli#unstable
