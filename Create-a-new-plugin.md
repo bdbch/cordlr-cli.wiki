@@ -20,13 +20,12 @@ module.exports = class MyPluginName extends CordlrPlugin {
     this.bot = bot
     this.config = config
 
-    this.name = 'My Plugin'
-    this.description = 'This plugin does something'
+    this.name = 'My Plugin' // The name that will be shown when using the core-plugin command "!plugins".
+    this.description = 'This plugin does something' // The description that will be shown when using the core-plugin command "!plugins".
   }
 }
 ```
-
-This class will be created on Cordlrs plugin loader.
+This class will be created on Cordlr's plugin loader.
 
 ## Adding commands to your plugin
 
@@ -41,18 +40,25 @@ module.exports = class MyPluginName extends CordlrPlugin {
     this.name = 'My Plugin'
     this.description = 'This plugin does something'
 
-    // Register your plugins commands which are useable inside the chat here
     this.commands = {
-      'command': {
-        'usage': '<argument1> <argument2>',
-        'function': 'doSomething',
-        'description': 'This command does something',
-        'permissions': []
-      }
+      'command': { // Name of your command (in this example the trigger will be !command).
+        'usage': '<argument1> <argument2>', // Short usage explanation.
+        'function': 'doSomething', // Name of the function that will be triggered by "!command".
+        'description': 'This command does something', // Short description of what this command does.
+        'permissions': [] // Will check whether the user has permission to execute this command.
+      },
+      // You can have multiple commands 
+      // 'play': {
+        // 'usage': '<arg1> <arg2>',
+        // 'function': 'doSomethingElse',
+        // 'description': 'This command does something else',
+        // 'permissions': ['ADMINISTRATOR']
+      // }
     }
   }
 }
 ```
+Read more about **permissions** [here](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS)
 
 ## Adding the functionality behind your command
 
@@ -67,7 +73,6 @@ module.exports = class MyPluginName extends CordlrPlugin {
     this.name = 'My Plugin'
     this.description = 'This plugin does something'
 
-    // Register your plugins commands which are useable inside the chat here
     this.commands = {
       'command': {
         'usage': '<argument1> <argument2>',
