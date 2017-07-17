@@ -2,17 +2,15 @@ This little guide will show you how to create a new plugin.
 
 ## Initialising your plugin
 
-> We recommend to use the devserver inside the cordlr-cli repository since it allows you to debug it directly inside VS Code or run the server from the same repository
+> We recommend you to use the **devserver** inside the cordlr-cli repository. It works great with Visual Studio Code Debugger since it allows you to debug directly inside VS Code. Without VS Code you can `cd` into the `devserver` folder and run `npm start` or `yarn start` or `../bin/cordlr start`.
 
-Create a new folder inside your servers `plugins` folder with your plugins name prefixed with a `cordlr-`
+While developing a new plugin you can use the `plugins` folder within the *devserver*, just make sure you prefix your plugin-folder name with `cordlr-`. (E.g `devserver/plugins/cordlr-[plugin-name]`). Then run `npm init` inside your *cordlr-[plugin-name]* to initiate a new npm project.
 
 > Cordlr plugins are **always** prefixed with `cordlr-` so users can easily find them on npm
 
-Inside your new plugin folder, run `npm init` and add all package informations for your plugin.
-
 ## Creating the entry point
 
-Cordlr plugins are always starting inside the `index.js`. Create this file inside your plugins folder and add the following code to your index.js
+Cordlr plugins always use `index.js` as entrypoint so create this file inside your *cordlr-[plugin-name]* folder and add the following code to your **index.js**
 
 ```js
 module.exports = class MyPluginName extends CordlrPlugin {
