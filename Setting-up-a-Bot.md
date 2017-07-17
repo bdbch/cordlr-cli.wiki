@@ -39,7 +39,7 @@ You can use the following demo code for this file. (remove // comments)
   ]
 }
 ```
-- **Token**: Your Discord Bot Token [Create a Discord Bot Token and Client-ID](#Create-a-Discord-Bot-Token-and-Client-ID).
+- **Token**: Your Discord Bot Token [Create a Discord Bot Token and Client-ID](#create-a-discord-bot-token-and-client-id).
 - **Prefix**: The prefix to trigger a command (E.g `!help`).
 - **Plugins**: A list of desired plugins. (**Note**: Plugins need to be installed before use - E.g `npm i -S cordlr-ddg`)
 
@@ -48,7 +48,7 @@ As you can see, there are two predefined plugins, they are not required and can 
 - **Remove**: `npm uninstall cordlr-ddg cordlr-giphy --save` or `yarn remove cordlr-ddg cordlr-giphy`
 
 ## Invite the Bot to your server
-Make sure you have created a server / guild on discord, then copy the URL into your browser and changed the Client-ID to your actual Client-ID you got from [Create a Discord Bot Token and Client-ID](#Create-a-Discord-Bot-Token-and-Client-ID).
+Make sure you have created a server / guild on discord, then copy the URL into your browser and changed the Client-ID to your actual Client-ID you got from [Create a Discord Bot Token and Client-ID](#create-a-discord-bot-token-and-client-id).
 
 `https://discordapp.com/api/oauth2/authorize?client_id=`**`Client-ID`**`&scope=bot&permissions=0`
 
