@@ -7,9 +7,7 @@
 
 * [Bot Development](bot-development)
   * [Create a new Bot plugin](create-a-new-plugin)
-  * [The Plugin Class](plugin-class)
   * [Using the Plugin API](plugin-api)
-  * [Using the Cordlr API](cordlr-api)
 * [Contribution](contribution)
   * [CLI](the-cli)
   * [Loader](loader)
