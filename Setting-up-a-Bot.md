@@ -44,4 +44,4 @@ If you wish to use them anyway, you first need to install them into your bots di
 
 ## Starting the Bot
 
-Thats it! You can run the bot now via running `cordlr` in your new folder.
+Thats it! You can run the bot now via running `cordlr start` in your new folder.
