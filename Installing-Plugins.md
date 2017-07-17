@@ -19,3 +19,7 @@ If you found a plugin you want to install you can use the following methods:
 ## Adding a plugin to your configuration
 
 Inside your bots **cordlr.json** add the plugin name to the array of **plugins**.
+
+## Installing plugins manually
+
+You can also install plugins via adding a plugin folder inside a `plugins` folder and add the folder name to your **cordlr.json**
