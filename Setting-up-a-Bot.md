@@ -3,13 +3,15 @@ This guide will teach you how to setup a new Cordlr Bot for your Discord server.
 **Important Note**<br>
 You can also use the **Yeoman generators** for [plugins](https://github.com/Devcord/generator-cordlr-plugin) or [servers](https://github.com/Devcord/generator-cordlr-server) to save time and energy.
 
-## Create a Discord Bot Token
+## Create a Discord Bot Token and Client-ID
 
-You can create a token at https://discordapp.com/developers/applications/me. You will have to login with your Discord user and this will give you the option to add a **New App**, Here you will have to make a desired name for your bot and optionally add description and avatar. When you are done click **Create App**. 
+You can create a token and client-id at https://discordapp.com/developers/applications/me. You will have to login with your Discord credentials and this will provide you with the option to add a **New App**, here you have to make a name for your bot and optionally add description and avatar. When you are done click **Create App**. 
 
-This will redirect you to a new page where you can see your bot details such as Client-ID, Client-Secret, Username and **Token**. Here you will be needing the Token which you can make visible by clicking on **click to reveal**
+This will redirect you to a new page where you can see your bot details such as **Client-ID**, Client-Secret, Username and **Token**. 
 
-> Make sure to keep this token safe and don't send it over the internet.
+Here you will be needing the **Client-ID** and **Token** which can be made visible by clicking on **click to reveal**. The Token will be used to start the bot and Client-ID will be used to invite the bot to your own server.
+
+> This is your unique bot token, do **not** share with strangers!
 
 ## Creating the Bot Directory
 
@@ -24,11 +26,11 @@ This will redirect you to a new page where you can see your bot details such as 
 
 In your new folder create a file called **cordlr.json**. This is the main configuration file which your bot will rely on and holds all the important information about plugins and the authentication token.
 
-You can use the following demo code for this file.
+You can use the following demo code for this file. (remove // comments)
 
 ```js
 {
-  "token": "put-your-bot-token-here",
+  "token": "put-your-super-secret-bot-token-here",
   "prefix": "!",
   "plugins": [
     "cordlr-ddg",
@@ -37,13 +39,20 @@ You can use the following demo code for this file.
   ]
 }
 ```
-- **Token**: Your Discord Bot Token [Create a Discord Bot Token](#Create-a-Discord-Bot-Token).
+- **Token**: Your Discord Bot Token [Create a Discord Bot Token and Client-ID](#Create-a-Discord-Bot-Token-and-Client-ID).
 - **Prefix**: The prefix to trigger a command (E.g `!help`).
 - **Plugins**: A list of desired plugins. (**Note**: Plugins need to be installed before use - E.g `npm i -S cordlr-ddg`)
 
 As you can see, there are two predefined plugins, they are not required and can be removed. You can add or remove as many plugins as you want. 
 - **Add**: `npm install cordlr-ddg cordlr-giphy --save` or `yarn add cordlr-ddg cordlr-giphy`
 - **Remove**: `npm uninstall cordlr-ddg cordlr-giphy --save` or `yarn remove cordlr-ddg cordlr-giphy`
+
+## Invite the Bot to your server
+Make sure you have created a server / guild on discord, then copy the URL into your browser and changed the Client-ID to your actual Client-ID you got from [Create a Discord Bot Token and Client-ID](#Create-a-Discord-Bot-Token-and-Client-ID).
+
+`https://discordapp.com/api/oauth2/authorize?client_id=`**`Client-ID`**`&scope=bot&permissions=0`
+
+For more information read the Discord oauth2 [documentation](https://discordapp.com/developers/docs/topics/oauth2).
 
 ## Starting the Bot
 
@@ -55,3 +64,13 @@ You can now start the bot with `node_modules/cordlr-cli/bin/cordlr start` or upd
 },
 ```
 and run `npm start` or `yarn start`.
+
+## Core Plugin Command
+- **!help**: Lists all available commands.
+- **!plugins**: Lists all installed Cordlr plugins.
+- **!stats**: Shows the server stats.
+- **!users**: Shows the current user count.
+- **!prune x**: Prunes (delete/remove/clean) the last x messages.
+- **!restart**: Restarts the current bot instance.
+- **!update**: Updates the current bot instance.
+- **!stop**: Stops the current bot instance.
