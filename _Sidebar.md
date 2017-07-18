@@ -7,7 +7,7 @@
 
 * [Bot Development](bot-development)
   * [Create a new Bot plugin](create-a-new-plugin)
-  * [Using the Plugin API](plugin-api)
+  * [Using the Plugin API](using-the-plugin-api)
 * [Contributing](contributing)
   * [Contributing to the CLI](contributing-to-the-cli)
   * [Contributing to the Loader](contributing-to-the-loader)
