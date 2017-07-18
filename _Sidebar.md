@@ -8,15 +8,12 @@
 * [Bot Development](bot-development)
   * [Create a new Bot plugin](create-a-new-plugin)
   * [Using the Plugin API](plugin-api)
-* [Contribution](contribution)
-  * [CLI](the-cli)
-  * [Loader](loader)
-    * [PluginLoader](plugin-loader)
-    * [ScheduleManager](schedule-manager)
-    * [MessageHandler](message-handler)
-  * [Core Plugins](core-plugins)
-    * [cordlr-help](cordlr-help)
-* [Cordlr Subpackages](cordlr-subpackages)
+* [Contributing](contributing)
+  * [Contributing to the CLI](contributing-to-the-cli)
+  * [Contributing to the Loader](contributing-to-the-loader)
+  * [Contributing to the Plugin API](contributing-to-the-plugin-api)
+  * [Contributing to the Core Plugins](contributing-to-the-core-plugins)
+  * [Contributing to the Yeoman Generators](contributing-to-the-yeoman-generators)
 
 ## Resources
 
